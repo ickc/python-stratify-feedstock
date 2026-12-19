@@ -39,7 +39,7 @@ if "%PROCESSOR_ARCHITECTURE%"=="AMD64" (
 call :start_group "Provisioning base env with micromamba"
 
 set "MAMBA_ROOT_PREFIX=%MINIFORGE_HOME%-micromamba-%RANDOM%"
-set "MICROMAMBA_URL=https://github.com/mamba-org/micromamba-releases/releases/download/%MICROMAMBA_VERSION%/micromamba-win-%short_arch%"
+set "MICROMAMBA_URL=https://github.com/conda-forge/micromamba-pixi-releases/releases/download/%MICROMAMBA_VERSION%/micromamba-win-%short_arch%"
 set "MICROMAMBA_TMPDIR=%TMP%\micromamba-%RANDOM%"
 set "MICROMAMBA_EXE=%MICROMAMBA_TMPDIR%\micromamba.exe"
 
