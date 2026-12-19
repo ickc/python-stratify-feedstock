@@ -11,7 +11,7 @@ source:
 
 build:
   skip: true  # [py<311]
-  number: 4
+  number: 5
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
@@ -59,3 +59,4 @@ extra:
     - ocefpaf
     - pelson
     - HGWright
+    - ickc
